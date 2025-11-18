@@ -1,0 +1,104 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Business",
+      "price": 59.99,
+      "category": "Technical",
+      "rating": 4.5,
+      "image": "https://i.ibb.co/twsCQjr2/download.jpg",
+      "stock": 25,
+      "description": "High-quality wireless headphone with deep bass and noise cancellation. Perfect for music lovers and professionals who need a distraction-free environment. Features soft cushioned ear pads, long-lasting battery backup, and premium build quality. Ideal for travel, study, gaming, and work meetings."
+    },
+    {
+      "id": "2",
+      "name": "Development",
+      "price": 89.99,
+      "category": "Marketing",
+      "rating": 4.7,
+      "image": "https://i.ibb.co/ksCMMPBd/download-2.jpg",
+      "stock": 40,
+      "description": "Track heart rate, steps, sleep cycles, and receive notifications directly. Designed with a lightweight body and soft strap for all-day comfort. Includes multiple sports modes and water-resistant technology for daily fitness and outdoor activities. Syncs seamlessly with Android and iOS devices."
+    },
+    {
+      "id": "3",
+      "name": "HD Monitor",
+      "price": 299.99,
+      "category": "Finance",
+      "rating": 4.8,
+      "image": "https://i.ibb.co/3Y0HhmJ0/download-3.jpg",
+      "stock": 12,
+      "description": "Crystal-clear 4K display ideal for gaming, editing, and productivity. Features ultra-thin bezels, 1ms response time, HDR mode, and anti-glare coating for longer usage. Suitable for professional designers, video editors, and competitive gamers who demand high-end clarity and performance."
+    },
+    {
+      "id": "4",
+      "name": "Keyboard",
+      "price": 79.99,
+      "category": "Design",
+      "rating": 4.6,
+      "image": "https://i.ibb.co/gMjN59kF/download-4.jpg",
+      "stock": 18,
+      "description": "RGB mechanical keyboard with blue switches and ergonomic design. Includes customizable lighting effects, high-durability keycaps, and wrist support for long-term typing or gaming. Built with premium materials to ensure accuracy and responsiveness during fast typing sessions."
+    },
+    {
+      "id": "5",
+      "name": "Design",
+      "price": 29.99,
+      "category": "Brand",
+      "rating": 4.3,
+      "image": "https://i.ibb.co/0pgzMGsS/download-5.jpg",
+      "stock": 50,
+      "description": "Fast charging power bank with dual USB output and LED status indicator. Lightweight design makes it easy to carry anywhere. Perfect for travelers, students, and mobile users who need instant charging on the go. Ensures stable output and long-term battery health."
+    },
+    {
+      "id": "6",
+      "name": "Marketing",
+      "price": 649.99,
+      "category": "Gaming",
+      "rating": 4.9,
+      "image": "https://i.ibb.co/JjKr8qFn/download-6.jpg",
+      "stock": 8,
+      "description": "Professional-grade DSLR camera with 24MP sensor and 4K recording. Designed for photographers and filmmakers looking for sharp, detailed images. Features fast autofocus, wide ISO range, image stabilization, and versatile lens support. Ideal for events, portraits, landscapes, and studio work."
+    },
+    {
+      "id": "7",
+      "name": "Finance",
+      "price": 24.99,
+      "category": "Data Science",
+      "rating": 4.4,
+      "image": "https://i.ibb.co/yFM7Fp1t/download-7.jpg",
+      "stock": 33,
+      "description": "High precision gaming mouse with customizable RGB lights. Comes with adjustable DPI settings, ergonomic grip, and programmable buttons for competitive gaming. Smooth sensor performance ensures accurate movement tracking for FPS, MOBA, and strategy games."
+    },
+    {
+      "id": "8",
+      "name": "Gaming",
+      "price": 19.99,
+      "category": "Gaming",
+      "rating": 4.2,
+      "image": "https://i.ibb.co/twsCQjr2/download.jpg",
+      "stock": 47,
+      "description": "Dual-fan cooling pad to keep your laptop temperature low during heavy use. Provides adjustable height settings, silent airflow, and metal mesh build for maximum heat dissipation. Perfect for gamers, editors, and programmers who want better laptop performance and durability."
+    },
+    {
+      "id": "9",
+      "name": "Design",
+      "price": 39.99,
+      "category": "Softwre",
+      "rating": 4.4,
+      "image": "https://i.ibb.co/wFmsnRBy/images-1.jpg",
+      "stock": 30,
+      "description": "Compact earbuds with active noise cancellation and long battery life. Offers deep bass, clear vocals, and comfortable fit for all-day use. Includes touch controls, quick pairing, and fast charging support. Perfect for travel, gym, and everyday listening."
+    },
+    {
+      "id": "10",
+      "name": "Data Science",
+      "price": 14.99,
+      "category": "Brand",
+      "rating": 4.1,
+      "image": "https://i.ibb.co/5hPkcSnT/images.jpg",
+      "stock": 60,
+      "description": "Color-changing LED strip lights with mobile app and voice control. Perfect for room decoration, gaming setup, or party lighting. Offers multiple color modes, brightness adjustments, timer settings, and easy installation with adhesive backing."
+    }
+  ]
+}
